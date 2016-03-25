@@ -7,4 +7,6 @@ Documentation for the C/C++ API can be found [[here|ccppapi]].
 
 Documentation for the Java API can be found [[here|javaapi]].
 
+Documentation for the command line tool can be found [[here|cmdtool]].
 
+Bugs should be reported [here](https://github.com/MicroscopeAutoPilot/AutoPilot/issues)
