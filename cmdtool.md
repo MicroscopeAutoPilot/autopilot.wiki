@@ -1,5 +1,19 @@
 # Command Line Tool #
 
+The Command line tool can be built using Gradle with the following command:
+
+    ./gradlew cmdlinetool
+
+After that the corresponding jar file can be found here:
+
+    ./build/libs/AutoPilotTool.jar
+
+This is an executable jar that can be run with:
+
+    java -jar AutoPilotTool.jar 
+
+This will output the following list of options:
+
     -~==============================~-
     AutoPilot Command Line Tool       
     Loic Royer 2015 (royer@mpi-cbg.de)
