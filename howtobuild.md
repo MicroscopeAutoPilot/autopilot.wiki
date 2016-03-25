@@ -6,7 +6,7 @@
 - Building AutoPilot requires Java JDK 8 installed on the machine.
 Get it [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
 
-- Clone the repository on your machine with: 
+- Clone the repository on your machine 
 
      git clone https://github.com/MicroscopeAutoPilot/AutoPilot.git
 
