@@ -1,5 +1,20 @@
 # AutoPilot C/C++ API
 
+The AutoPilot C/C++ API provides a minimal subset of C/C++ functions that
+allow the integration of AutoPilot into microscope control software written 
+in C/C++ or even LabVIEW.
+
+## LabVIEW:
+
+Modern versions of LabVIEW can easily be imported in LabVIEW. Check [here](http://digital.ni.com/public.nsf/allkb/DCB90714981A1F148625731E00797C33) for a step by step instructions.
+
+## Usage:
+
+The example [Test.cpp](https://github.com/MicroscopeAutoPilot/AutoPilot/blob/master/src/cpp/test/Test.cpp)
+illustrates how to use the C/C++ API.
+
+## List of functions in the C/C++ API:
+
 ```cpp
 
 ////****************************************************************************
