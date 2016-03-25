@@ -8,7 +8,7 @@ Get it [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downl
 
 - Clone the repository on your machine with: 
 
-    git clone https://github.com/MicroscopeAutoPilot/AutoPilot.git
+     git clone https://github.com/MicroscopeAutoPilot/AutoPilot.git
 
 ## Building with Gradle:
 
