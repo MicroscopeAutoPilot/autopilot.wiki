@@ -1,4 +1,3 @@
-![AutoPilot Logo](wiki/images/AutoPilotLogo.jpg | width=100)
 <img src="https://github.com/MicroscopeAutoPilot/AutoPilot/wiki/images/AutoPilotLogo.jpg" width="100">
 
 Welcome to the AutoPilot wiki!
