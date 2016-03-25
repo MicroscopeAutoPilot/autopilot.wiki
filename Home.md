@@ -1,6 +1,6 @@
 <img src="https://github.com/MicroscopeAutoPilot/AutoPilot/wiki/images/AutoPilotLogo.jpg" width="100">
 
-Welcome to the AutoPilot wiki!
+# Welcome to the AutoPilot wiki! #
 
 
 Follow instruction [[here|howtobuild]] on how to build the project.
