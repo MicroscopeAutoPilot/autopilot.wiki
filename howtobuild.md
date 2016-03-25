@@ -3,11 +3,9 @@
 
 ## Prerequisites:
 
-- Building AutoPilot requires Java JDK 8 installed on the machine.
+Building AutoPilot requires Java JDK 8 installed on the machine.
 Get it [here](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).
-
-- Clone the repository on your machine with:
-
+Clone the repository on your machine with:
 
      git clone https://github.com/MicroscopeAutoPilot/AutoPilot.git
 
@@ -18,6 +16,7 @@ The AutoPilot project uses Gradle as the build system. Thanks to the Gradle wrap
     ./gradlew build
  
 or in Windows:
+
     gradlew.bat build 
 
 This will build the project. If you want to build the command line tool type:
