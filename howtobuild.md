@@ -23,3 +23,8 @@ This will build the project. If you want to build the command line tool type:
 
     ./gradlew cmdlinetool 
 
+If needed, you can generate Eclipse or Intellij Idea projects with:
+
+    ./gradlew eclipse
+
+    ./gradlew idea  
