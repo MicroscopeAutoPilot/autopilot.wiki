@@ -1,6 +1,6 @@
 # AutoPilot C/C++ API
 
-'''C++
+'''cpp
     ////****************************************************************************
     //  Library initialization and termination:
 
