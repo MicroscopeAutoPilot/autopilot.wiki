@@ -1,6 +1,6 @@
 # AutoPilot C/C++ API
 
-'''cpp
+```cpp
 
 ////****************************************************************************
 //  Library initialization and termination:
@@ -111,5 +111,5 @@ int extrasolve( int     pNumberOfWavelengths,
                 bool*   pMissingObservations,
                 double* pMaxCorrections,
                 double* pNewStateVector);
-'''
+```
 
