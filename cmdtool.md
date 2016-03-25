@@ -1,1 +1,29 @@
-Command Line Tool
+# Command Line Tool #
+
+    -~==============================~-
+    AutoPilot Command Line Tool       
+    Loic Royer 2015 (royer@mpi-cbg.de)
+    Argument "FILE" is required
+     FILE                            : Tiff file to analyse or folder to run
+                                       mComputeBenchmark on.
+     -VerboseLog (--verbose-log)     : Verbose logging
+     -a (--compute-angles)           : Computes the lightsheet angle in defocus
+                                       stack
+     -b (--computebenchmark)         : Benchmarks focus measures on folder full of
+                                       TIFF files
+     -curve (--focus-curve)          : Output focus curve
+     -dz (--focus-step-size) N       : focus step size.
+     -er (--estimate-resolution)     : Estimate image resolution
+     -ff (--file-filter) VAL         : Benchmark: file filter
+     -fp (--fit-prob) N              : Fit probability (p-value) threshold
+     -io (--image-orientation) N     : Benchmark: measure filter
+     -ka (--keep-alive)              : Keep process alive
+     -lr (--lateral-resolution) N    : Lateral resolution (e.g. um)
+     -map (--focus-map)              : computes a focus map for TIFF stack
+     -mf (--measure-filter) VAL      : Benchmark: measure filter
+     -nb (--number-bins) N           : Number of bins
+     -psf (--psf-support-diameter) N : PSF support diameter.
+     -sfft (--stackfft)              : Computes the FFT power spectrum of each XY
+                                       slices of a stack.
+     -vl (--visualise-lightsheet)    : Visualize light-sheet in 3D
+     -wlog (--window-log)            : Output log in dedicated window
