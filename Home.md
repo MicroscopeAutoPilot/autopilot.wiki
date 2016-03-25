@@ -1,4 +1,4 @@
-![AutoPilot Logo](images/AutoPilotLogo.png "Logo")
+![AutoPilot Logo](images/AutoPilotLogo.jpg "Logo")
 
 Welcome to the AutoPilot wiki!
 
