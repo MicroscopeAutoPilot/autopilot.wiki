@@ -1,1 +1,1 @@
-AutoPilot Library Wiki | [main wiki page](http://github.com/MicroscopeAutoPilot/AutoPilot/wiki) | [main project page](https://microscopeautopilot.github.io/) 
+AutoPilot Library Wiki | [Main Wiki Page](http://github.com/MicroscopeAutoPilot/AutoPilot/wiki) | [Main Project Page](https://microscopeautopilot.github.io/) | [Issue Tracker](https://github.com/MicroscopeAutoPilot/AutoPilot/issues) | [Main Repository](https://github.com/MicroscopeAutoPilot/AutoPilot)
