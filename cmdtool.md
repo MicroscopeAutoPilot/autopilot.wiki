@@ -1,5 +1,20 @@
 # Command Line Tool #
 
+## Features
+
+The AutoPilot command line tool provides a number of capabilities for testing and analysis.
+It can:
+
+- map the 3D orientation of a lightsheet within a sample for a defocus stack,
+- benchmark focus metrics from defocus stacks contained in a folder,
+- compute the focus curve for a single defocus TIFF stack,
+- estimate resolution from a single image
+- compute a focus map for TIFF stack
+- compute the FFT power spectrum of each XY slice in a TIFF stack.
+
+
+## Usage
+
 The Command line tool can be built using Gradle with the following command:
 
     ./gradlew cmdlinetool
